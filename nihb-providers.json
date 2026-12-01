@@ -56575,8 +56575,8 @@
     "search": "aspen counselling services susanne wall aspen counselling services alberta edson edson social worker registered social worker english t7e edson abuse addiction anxiety childhood trauma depression grief & loss panic self-esteem self-harm stress trauma violence children & teens"
   },
   {
-    "name": "FAIRBROTHER COUNCELLING PSYCHOLOGY",
-    "legalName": "WALPERT FAIRBROTHER RACHEL",
+    "name": "Rachel Walpert Fairbrother",
+    "legalName": "Rachel Walpert Fairbrother",
     "businessName": "FAIRBROTHER COUNCELLING PSYCHOLOGY",
     "type": "Psychologist",
     "designation": "Registered Psychologist",
@@ -56586,12 +56586,12 @@
     "locations": [
       "Edmonton"
     ],
-    "displayLocation": "Edmonton",
+    "displayLocation": "Edmonton (in-person) · Alberta-wide virtual",
     "postal": "T6L",
     "virtual": "Yes",
     "language": "English",
     "indigenous": "No",
-    "fnExperience": "Unknown",
+    "fnExperience": "Yes",
     "supports": [
       "Abuse",
       "Addiction",
@@ -56608,16 +56608,20 @@
       "Stress",
       "Trauma",
       "Violence",
-      "Children & Teens"
+      "Children & Teens",
+      "Parenting Support",
+      "Life Transitions"
     ],
-    "website": "",
+    "website": "https://www.psychologytoday.com/ca/therapists/rachel-walpert-fairbrother-edmonton-ab/782759",
     "sourceType": "NIHB Master List",
     "sourceRegion": "ALBERTA",
     "sourceDate": "2026-06-01",
     "sourceUrl": "",
-    "lastVerified": "2026-06-01",
+    "lastVerified": "2026-11-30",
     "id": "CA01390",
-    "search": "fairbrother councelling psychology walpert fairbrother rachel fairbrother councelling psychology alberta edmonton edmonton psychologist registered psychologist english t6l edmonton abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem self-harm stress trauma violence children & teens"
+    "search": "rachel walpert fairbrother rachel walpert fairbrother fairbrother councelling psychology alberta edmonton edmonton (in-person) · alberta-wide virtual psychologist registered psychologist english t6l edmonton abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem self-harm stress trauma violence children & teens parenting support life transitions https://www.psychologytoday.com/ca/therapists/rachel-walpert-fairbrother-edmonton-ab/782759 in-person and virtual",
+    "serviceMode": "In-person and virtual",
+    "provinceWideVirtual": true
   },
   {
     "name": "WALSTRA PSYCHOLOGICAL SERVICES",
@@ -74295,9 +74299,10 @@
     "provinceName": "Manitoba",
     "location": "Starbuck",
     "locations": [
-      "Starbuck"
+      "Starbuck",
+      "Winnipeg"
     ],
-    "displayLocation": "Starbuck",
+    "displayLocation": "Starbuck · Winnipeg",
     "postal": "R0G",
     "virtual": "Yes",
     "language": "English",
@@ -74324,9 +74329,9 @@
     "sourceRegion": "MANITOBA",
     "sourceDate": "2026-06-01",
     "sourceUrl": "",
-    "lastVerified": "2026-06-01",
+    "lastVerified": "2026-11-30",
     "id": "CA01846",
-    "search": "white lotus therapy sasha junkin white lotus therapy manitoba starbuck starbuck social worker registered social worker english r0g starbuck abuse addiction anxiety childhood trauma crisis support depression grief & loss panic self-esteem self-harm stress trauma violence children & teens"
+    "search": "white lotus therapy sasha junkin white lotus therapy manitoba starbuck starbuck · winnipeg social worker registered social worker english r0g starbuck winnipeg abuse addiction anxiety childhood trauma crisis support depression grief & loss panic self-esteem self-harm stress trauma violence children & teens  "
   },
   {
     "name": "G-FIT CORP",
@@ -189420,47 +189425,42 @@
     "search": "rocco gizzarelli profession service rocco gizzarelli rocco gizzarelli profession service ontario hamilton hamilton social worker registered social worker english l8p hamilton abuse addiction childhood trauma crisis support grief & loss trauma violence children & teens"
   },
   {
-    "name": "CLARE GLASSCO",
+    "name": "Clare Glassco",
     "legalName": "Clare Glassco",
-    "businessName": "CLARE GLASSCO",
+    "businessName": "Clare Glassco Therapy",
     "type": "Social Worker",
-    "designation": "Registered Social Worker",
+    "designation": "MSW, RSW",
     "province": "ON",
     "provinceName": "Ontario",
     "location": "Ottawa",
     "locations": [
       "Ottawa"
     ],
-    "displayLocation": "Ottawa",
+    "displayLocation": "Ottawa (in-person) · Ontario and Northwest Territories virtual",
     "postal": "K2P",
     "virtual": "Yes",
     "language": "English",
     "indigenous": "No",
-    "fnExperience": "Unknown",
+    "fnExperience": "Yes",
     "supports": [
-      "Abuse",
-      "Addiction",
-      "Anxiety",
       "Childhood Trauma",
-      "Crisis Support",
-      "Depression",
-      "Grief & Loss",
-      "Panic",
-      "Self-Esteem",
-      "Self-Harm",
-      "Stress",
+      "Intergenerational Trauma",
+      "PTSD",
       "Trauma",
-      "Violence",
-      "Children & Teens"
+      "Violence & Domestic Violence",
+      "Depression",
+      "Anxiety"
     ],
-    "website": "",
+    "website": "https://www.clareglassco.ca",
     "sourceType": "NIHB Master List",
     "sourceRegion": "Ontario",
     "sourceDate": "2026-06-01",
     "sourceUrl": "",
-    "lastVerified": "2026-06-01",
+    "lastVerified": "2026-11-30",
     "id": "CA04691",
-    "search": "clare glassco clare glassco clare glassco ontario ottawa ottawa social worker registered social worker english k2p ottawa abuse addiction anxiety childhood trauma crisis support depression grief & loss panic self-esteem self-harm stress trauma violence children & teens"
+    "search": "clare glassco clare glassco clare glassco therapy ontario ottawa ottawa (in-person) · ontario and northwest territories virtual social worker msw, rsw english k2p ottawa childhood trauma intergenerational trauma ptsd trauma violence & domestic violence depression anxiety https://www.clareglassco.ca in-person (ottawa) and virtual (ontario and northwest territories)",
+    "provinceWideVirtual": true,
+    "serviceMode": "In-person (Ottawa) and virtual (Ontario and Northwest Territories)"
   },
   {
     "name": "HIDDEN CEDAR STABLES",
@@ -287312,9 +287312,9 @@
     "search": "dr. michel a.s. lariviere, c.psych and associates line tremblay dr. michel a.s. lariviere, c.psych and associates ontario sudbury sudbury psychologist registered psychologist english & french p3c sudbury abuse addiction anxiety childhood trauma depression grief & loss panic self-esteem stress violence children & teens trauma"
   },
   {
-    "name": "TEMBLAY COUNSELLING",
-    "legalName": "Michael Tremblay",
-    "businessName": "TEMBLAY COUNSELLING",
+    "name": "Micheal Tremblay",
+    "legalName": "Micheal Tremblay",
+    "businessName": "Tremblay Counselling Services",
     "type": "Social Worker",
     "designation": "Registered Social Worker",
     "province": "ON",
@@ -287346,14 +287346,14 @@
       "Violence",
       "Children & Teens"
     ],
-    "website": "",
+    "website": "https://tremblaycounselling.com",
     "sourceType": "NIHB Master List",
     "sourceRegion": "Ontario",
     "sourceDate": "2026-06-01",
     "sourceUrl": "",
-    "lastVerified": "2026-06-01",
+    "lastVerified": "2026-11-30",
     "id": "CA07131",
-    "search": "temblay counselling michael tremblay temblay counselling ontario timmins timmins social worker registered social worker english p4n timmins abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem stress trauma violence children & teens"
+    "search": "micheal tremblay micheal tremblay tremblay counselling services ontario timmins timmins social worker registered social worker english p4n timmins abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem stress trauma violence children & teens https://tremblaycounselling.com "
   },
   {
     "name": "BAY PSYCHOLOGY",
@@ -454179,5 +454179,134 @@
     "lastVerified": "2026-11-17",
     "id": "CA11888",
     "search": "agnieszka forfa, msw, rsw agnieszka forfa where the body of water changes ontario toronto toronto · ontario-wide virtual (virtual only) social worker msw, rsw english  toronto 2slgbtq+ addiction anxiety childhood trauma chronic illness chronic pain coping skills depression emotional regulation panic attacks ptsd stress & burnout trauma violence & domestic violence https://www.wherethebodyofwaterchanges.com/ virtual only"
+  },
+  {
+    "name": "Clare Glassco",
+    "legalName": "Clare Glassco",
+    "businessName": "Clare Glassco Therapy",
+    "type": "Social Worker",
+    "designation": "MSW, RSW",
+    "province": "NT",
+    "provinceName": "Northwest Territories",
+    "location": "Northwest Territories",
+    "locations": [
+      "Northwest Territories"
+    ],
+    "displayLocation": "Northwest Territories-wide virtual (based in Ottawa)",
+    "postal": "",
+    "virtual": "Yes",
+    "language": "English",
+    "indigenous": "No",
+    "fnExperience": "Yes",
+    "supports": [
+      "Childhood Trauma",
+      "Intergenerational Trauma",
+      "PTSD",
+      "Trauma",
+      "Violence & Domestic Violence",
+      "Depression",
+      "Anxiety"
+    ],
+    "website": "https://www.clareglassco.ca",
+    "sourceType": "Provider requested virtual service area",
+    "sourceRegion": "Northwest Territories — provider submitted",
+    "sourceDate": "2026-11-30",
+    "sourceUrl": "https://www.clareglassco.ca",
+    "lastVerified": "2026-11-30",
+    "id": "CA11889",
+    "search": "clare glassco clare glassco clare glassco therapy northwest territories northwest territories northwest territories-wide virtual (based in ottawa) social worker msw, rsw english  northwest territories childhood trauma intergenerational trauma ptsd trauma violence & domestic violence depression anxiety https://www.clareglassco.ca virtual only",
+    "provinceWideVirtual": true,
+    "serviceMode": "Virtual only",
+    "relatedListingId": "CA04691"
+  },
+  {
+    "name": "Kara Peet",
+    "legalName": "Kara Peet",
+    "businessName": "Kara Peet MSW RSW",
+    "type": "Social Worker",
+    "designation": "MSW, RSW",
+    "province": "ON",
+    "provinceName": "Ontario",
+    "location": "Toronto",
+    "locations": [
+      "Toronto"
+    ],
+    "displayLocation": "Toronto · Ontario-wide virtual (virtual only)",
+    "postal": "",
+    "virtual": "Yes",
+    "language": "English",
+    "indigenous": "No",
+    "fnExperience": "Yes",
+    "supports": [
+      "Childhood Trauma",
+      "Emotional Regulation",
+      "Intergenerational Trauma",
+      "Trauma",
+      "Violence & Domestic Violence",
+      "Relationships & Interpersonal Issues"
+    ],
+    "website": "https://www.karapeetmsw.ca",
+    "sourceType": "Provider-submitted directory request",
+    "sourceRegion": "Ontario",
+    "sourceDate": "2026-11-30",
+    "sourceUrl": "https://www.karapeetmsw.ca",
+    "lastVerified": "2026-11-30",
+    "id": "CA11890",
+    "serviceMode": "Virtual only",
+    "provinceWideVirtual": true,
+    "search": "kara peet kara peet kara peet msw rsw ontario toronto toronto · ontario-wide virtual (virtual only) social worker msw, rsw english  toronto childhood trauma emotional regulation intergenerational trauma trauma violence & domestic violence relationships & interpersonal issues https://www.karapeetmsw.ca virtual only"
+  },
+  {
+    "name": "Kelly Scott",
+    "legalName": "Kelly Scott",
+    "businessName": "KS Counselling & Consulting",
+    "type": "Social Worker",
+    "designation": "Registered Social Worker",
+    "province": "ON",
+    "provinceName": "Ontario",
+    "location": "Peterborough",
+    "locations": [
+      "Peterborough"
+    ],
+    "displayLocation": "Peterborough / Nogojiwanong (in-person) · Ontario-wide virtual",
+    "postal": "",
+    "virtual": "Yes",
+    "language": "English",
+    "indigenous": "No",
+    "fnExperience": "Yes",
+    "supports": [
+      "2SLGBTQ+",
+      "Anxiety",
+      "Childhood Trauma",
+      "Coping Skills",
+      "Depression",
+      "Crisis Support",
+      "Emotional Regulation",
+      "Chronic Illness",
+      "Identity & Self-Exploration",
+      "Indigenous Identity & Cultural Connection",
+      "Life Transitions",
+      "Panic Attacks",
+      "Parenting Support",
+      "Relationships & Interpersonal Issues",
+      "Self-Esteem",
+      "Stress & Burnout",
+      "Self-Harm",
+      "Sleep Difficulties",
+      "Trauma",
+      "Violence & Domestic Violence",
+      "Suicidal Thoughts",
+      "ADHD"
+    ],
+    "website": "https://kscounsellingconsulting.ca",
+    "sourceType": "Provider-submitted directory request",
+    "sourceRegion": "Ontario",
+    "sourceDate": "2026-11-30",
+    "sourceUrl": "https://kscounsellingconsulting.ca",
+    "lastVerified": "2026-11-30",
+    "id": "CA11891",
+    "serviceMode": "In-person and virtual",
+    "provinceWideVirtual": true,
+    "search": "kelly scott kelly scott ks counselling & consulting ontario peterborough peterborough / nogojiwanong (in-person) · ontario-wide virtual social worker registered social worker english  peterborough 2slgbtq+ anxiety childhood trauma coping skills depression crisis support emotional regulation chronic illness identity & self-exploration indigenous identity & cultural connection life transitions panic attacks parenting support relationships & interpersonal issues self-esteem stress & burnout self-harm sleep difficulties trauma violence & domestic violence suicidal thoughts adhd https://kscounsellingconsulting.ca in-person and virtual"
   }
 ]
