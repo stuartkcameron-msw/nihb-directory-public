@@ -40931,7 +40931,6 @@
     "indigenous": "No",
     "fnExperience": "Unknown",
     "supports": [
-      "Addiction",
       "Anxiety",
       "Childhood Trauma",
       "Crisis Support",
@@ -40949,9 +40948,9 @@
     "sourceRegion": "ALBERTA",
     "sourceDate": "2026-06-01",
     "sourceUrl": "",
-    "lastVerified": "2026-06-01",
+    "lastVerified": "2026-12-14",
     "id": "CA01004",
-    "search": "aspire counselling and psychology denelle o'reilly aspire counselling and psychology alberta spruce grove spruce grove psychologist registered psychologist english t7x spruce grove addiction anxiety childhood trauma crisis support depression grief & loss panic self-esteem self-harm stress trauma children & teens"
+    "search": "aspire counselling and psychology denelle o'reilly aspire counselling and psychology alberta spruce grove spruce grove psychologist registered psychologist english t7x spruce grove anxiety childhood trauma crisis support depression grief & loss panic self-esteem self-harm stress trauma children & teens"
   },
   {
     "name": "Denelle O’Reilly",
@@ -92525,50 +92524,6 @@
   {
     "name": "Dr. Lindsay Woods, C. Psych.",
     "legalName": "Dr. Lindsay Woods, C. Psych.",
-    "businessName": "MACC",
-    "type": "Psychologist",
-    "designation": "Registered Psychologist",
-    "province": "MB",
-    "provinceName": "Manitoba",
-    "location": "Winnipeg",
-    "locations": [
-      "Winnipeg"
-    ],
-    "displayLocation": "Winnipeg",
-    "postal": "R3G",
-    "virtual": "Yes",
-    "language": "English",
-    "indigenous": "Yes",
-    "fnExperience": "Unknown",
-    "supports": [
-      "Abuse",
-      "Addiction",
-      "Anxiety",
-      "Childhood Trauma",
-      "Crisis Support",
-      "Depression",
-      "Grief & Loss",
-      "Residential School Trauma",
-      "MMIW",
-      "Panic",
-      "Self-Esteem",
-      "Self-Harm",
-      "Trauma",
-      "Violence",
-      "Children & Teens"
-    ],
-    "website": "",
-    "sourceType": "NIHB Master List",
-    "sourceRegion": "MANITOBA",
-    "sourceDate": "2026-06-01",
-    "sourceUrl": "",
-    "lastVerified": "2026-12-14",
-    "id": "CA02280",
-    "search": "dr. lindsay woods, c. psych. dr. lindsay woods, c. psych. macc manitoba winnipeg winnipeg psychologist registered psychologist english r3g winnipeg abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem self-harm trauma violence children & teens  "
-  },
-  {
-    "name": "Dr. Lindsay Woods, C. Psych.",
-    "legalName": "Dr. Lindsay Woods, C. Psych.",
     "businessName": "TALL GRASS PSYCHOLOGY",
     "type": "Psychologist",
     "designation": "Registered Psychologist",
@@ -92602,14 +92557,14 @@
       "Violence",
       "Children & Teens"
     ],
-    "website": "",
+    "website": "https://www.tallgrasspsychology.com/tall-grass-psychology-team",
     "sourceType": "NIHB Master List",
     "sourceRegion": "MANITOBA",
     "sourceDate": "2026-06-01",
     "sourceUrl": "",
     "lastVerified": "2026-12-14",
     "id": "CA02281",
-    "search": "dr. lindsay woods, c. psych. dr. lindsay woods, c. psych. tall grass psychology manitoba winnipeg winnipeg psychologist registered psychologist english r3y winnipeg abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem self-harm stress trauma violence children & teens  "
+    "search": "dr. lindsay woods, c. psych. dr. lindsay woods, c. psych. tall grass psychology manitoba winnipeg winnipeg psychologist registered psychologist english r3y winnipeg abuse addiction anxiety childhood trauma crisis support depression grief & loss residential school trauma mmiw panic self-esteem self-harm stress trauma violence children & teens https://www.tallgrasspsychology.com/tall-grass-psychology-team"
   },
   {
     "name": "Dr. Lindsay Woods, C. Psych.",
